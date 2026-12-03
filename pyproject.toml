@@ -148,7 +148,7 @@ requires = [
 build-backend = "pdm.backend"
 
 [tool.uv.pip]
-# restrict source builds only for specific packages
+# restrict source builds (but only for specific packages)
 only-binary = ["opencv-python", "pyqt6"]
 
 [tool.uv]
